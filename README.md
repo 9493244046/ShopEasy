@@ -1,5 +1,4 @@
-# ShopEasy
-E-commerce website project 
+
 # ShopEasy
 
 E-commerce website project
